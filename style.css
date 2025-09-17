@@ -1,0 +1,11 @@
+table, th, td {
+    border: 2px solid black;
+}
+table {
+    border-collapse: collapse;
+    background-color: pink;
+    transition: background-color 0.5s ease, width 0.3s linear;
+    align-content: center;
+    float: unset;
+    margin: 0 auto;
+}
