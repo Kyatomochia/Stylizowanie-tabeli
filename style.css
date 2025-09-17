@@ -3,9 +3,7 @@ table, th, td {
 }
 table {
     border-collapse: collapse;
-    transition: background-color 0.5s ease, width 0.3s linear;
     align-content: center;
     float: unset;
     margin: 0 auto;
-
 }
